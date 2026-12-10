@@ -32,9 +32,6 @@ alt-slash    = 'layout tiles horizontal vertical'
 alt-enter    = 'layout accordion tiles'
 alt-shift-m  = 'fullscreen'
 
-# --- Window management ---
-alt-w = 'close --quit-if-last-window'
-
 # --- App launchers (open-at-cwd opens at the focused terminal's CWD) ---
 alt-f = 'exec-and-forget $HOME/.config/aerospace/open-at-cwd.sh finder'
 alt-q = 'exec-and-forget open -na Warp'

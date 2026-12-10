@@ -56,7 +56,6 @@ It's idempotent — re-run it any time.
 | `alt + enter`             | Toggle accordion ↔ tiles layout                     |
 | `alt + slash`             | Toggle tiles orientation                            |
 | `alt + shift + m`         | Fullscreen current window                           |
-| `alt + w`                 | Close window (and quit app if it was the last)      |
 | `alt + minus` / `alt + =` | Resize                                              |
 | `alt + f`                 | Open Finder (floating) at terminal's CWD            |
 | `alt + q`                 | Open new Warp window                                |
