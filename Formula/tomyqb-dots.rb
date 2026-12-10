@@ -1,8 +1,8 @@
 class TomyqbDots < Formula
   desc "Personal dotfiles installer for TomyQB development environment"
   homepage "https://github.com/TomyQB/tomyqb-dots"
-  url "https://github.com/TomyQB/tomyqb-dots/archive/refs/tags/v0.2.21.tar.gz"
-  sha256 "d28c61bc47b841d8f67b281431d785ad52cb571e9fe1495e32ac9745f1249805"
+  url "https://github.com/TomyQB/tomyqb-dots/archive/refs/tags/v0.2.22.tar.gz"
+  sha256 "d3e16f2e520403246decb764cb2161f156753a8310335e93f5bc13891b4d4123"
   license "MIT"
   head "https://github.com/TomyQB/tomyqb-dots.git", branch: "main"
 
